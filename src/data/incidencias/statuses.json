@@ -1,0 +1,5 @@
+[
+  { "id": "Pendiente", "label": "Pendiente" },
+  { "id": "En proceso", "label": "En proceso" },
+  { "id": "Resuelto", "label": "Resuelto" }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "alumbrado", "name": "Alumbrado público", "icon": "☼" },
+  { "id": "vias", "name": "Vías y veredas", "icon": "↗" },
+  { "id": "limpieza", "name": "Limpieza pública", "icon": "✳" },
+  { "id": "areas-verdes", "name": "Áreas verdes", "icon": "✿" }
+]

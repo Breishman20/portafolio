@@ -1,0 +1,8 @@
+[
+  { "id": "patrones", "areaId": "razonamiento", "name": "Patrones y secuencias", "description": "Encuentra reglas y relaciones numéricas." },
+  { "id": "proporciones", "areaId": "razonamiento", "name": "Proporcionalidad", "description": "Resuelve situaciones con razones y porcentajes." },
+  { "id": "lectura", "areaId": "comunicacion", "name": "Comprensión lectora", "description": "Interpreta ideas, propósitos e inferencias." },
+  { "id": "vocabulario", "areaId": "comunicacion", "name": "Lenguaje en contexto", "description": "Reconoce el sentido de palabras y expresiones." },
+  { "id": "metodo", "areaId": "ciencia", "name": "Método científico", "description": "Distingue observaciones, hipótesis y evidencias." },
+  { "id": "ecosistemas", "areaId": "ciencia", "name": "Ecosistemas", "description": "Explora relaciones entre organismos y ambiente." }
+]

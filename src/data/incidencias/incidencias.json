@@ -1,0 +1,7 @@
+[
+  { "id": "INC-104", "title": "Luminaria apagada en parque", "category": "Alumbrado público", "description": "La luminaria junto al sendero central no enciende durante la noche.", "latitude": -13.4092, "longitude": -76.1331, "status": "Pendiente", "reporter": "Vecino de prueba", "createdAt": "2026-11-24T18:20:00.000Z" },
+  { "id": "INC-103", "title": "Vereda con losetas sueltas", "category": "Vías y veredas", "description": "Hay losetas levantadas cerca del cruce peatonal; conviene señalizar la zona.", "latitude": -13.4068, "longitude": -76.1304, "status": "En proceso", "reporter": "Usuario demo", "createdAt": "2026-11-23T12:05:00.000Z" },
+  { "id": "INC-102", "title": "Residuos junto al contenedor", "category": "Limpieza pública", "description": "Se acumularon bolsas fuera del contenedor después del recojo.", "latitude": -13.4122, "longitude": -76.1372, "status": "Pendiente", "reporter": "Vecina ficticia", "createdAt": "2026-11-22T09:40:00.000Z" },
+  { "id": "INC-101", "title": "Jardín necesita mantenimiento", "category": "Áreas verdes", "description": "El jardín de la plazuela requiere poda y riego.", "latitude": -13.4059, "longitude": -76.1355, "status": "Resuelto", "reporter": "Participante demo", "createdAt": "2026-11-20T15:15:00.000Z" },
+  { "id": "INC-100", "title": "Bache en vía secundaria", "category": "Vías y veredas", "description": "Un bache pequeño ocupa parte del carril junto a la esquina.", "latitude": -13.414, "longitude": -76.1291, "status": "En proceso", "reporter": "Vecino de prueba", "createdAt": "2026-11-19T11:30:00.000Z" }
+]

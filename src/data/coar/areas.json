@@ -1,0 +1,5 @@
+[
+  { "id": "razonamiento", "name": "Razonamiento matemático", "short": "RM", "description": "Patrones, lógica y estrategias para resolver problemas.", "color": "mint" },
+  { "id": "comunicacion", "name": "Comunicación", "short": "CO", "description": "Comprensión lectora, lenguaje y análisis de textos.", "color": "blue" },
+  { "id": "ciencia", "name": "Ciencia y tecnología", "short": "CT", "description": "Observación, experimentación y pensamiento científico.", "color": "orange" }
+]

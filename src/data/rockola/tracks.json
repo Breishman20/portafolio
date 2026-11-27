@@ -1,0 +1,9 @@
+[
+  { "id": "track-01", "title": "Luces de medianoche", "artist": "Nube Polar", "album": "Calles de papel", "duration": 214 },
+  { "id": "track-02", "title": "Un lugar para volver", "artist": "Costa Clara", "album": "Horizonte cercano", "duration": 198 },
+  { "id": "track-03", "title": "Ritmo de domingo", "artist": "La Banda Imaginaria", "album": "Sesión abierta", "duration": 231 },
+  { "id": "track-04", "title": "Ventana al sur", "artist": "Mar de Fondo", "album": "Mapas pequeños", "duration": 205 },
+  { "id": "track-05", "title": "Bailar sin reloj", "artist": "Satélite Rosa", "album": "Modo fiesta", "duration": 187 },
+  { "id": "track-06", "title": "Frecuencia de verano", "artist": "Tarde Eléctrica", "album": "Aire libre", "duration": 220 },
+  { "id": "track-07", "title": "Punto de encuentro", "artist": "Los Pasajeros", "album": "En compañía", "duration": 202 }
+]
