@@ -62,7 +62,7 @@ export const projects: Project[] = [
     summary: 'Aplicación colaborativa para crear salas, agregar canciones a una cola común y votar por lo que debería sonar a continuación.',
     problem: 'En reuniones y eventos, la selección musical suele depender de una sola persona y no refleja fácilmente las preferencias del grupo.',
     objective: 'Permitir que quienes participan propongan canciones y organicen la cola mediante votos, con una vista central de reproducción.',
-    features: ['Sala de demostración y participantes ficticios', 'Catálogo local de canciones', 'Cola ordenada por votos', 'Controles simulados para avanzar la reproducción'],
+    features: ['Sala local de demostración y participantes ficticios', 'Búsqueda de canciones y vistas previas de iTunes', 'Cola ordenada por votos', 'Reproducción de muestras con controles del navegador'],
     technologies: ['PHP', 'MySQL / MariaDB', 'JavaScript', 'Bootstrap', 'iTunes Search API (original)'],
     demoPath: '/demo/rockola',
     accent: 'violet',

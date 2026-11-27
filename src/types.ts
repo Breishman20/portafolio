@@ -55,6 +55,8 @@ export interface Track {
   artist: string
   album: string
   duration: number
+  previewUrl: string
+  artworkUrl: string
 }
 
 export interface QueueTrack extends Track {

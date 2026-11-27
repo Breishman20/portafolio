@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { addIncident, advanceRockolaQueue, calculateQuizResult, changeIncidentStatus, toggleTrackVote } from './demoRules'
-import type { Incident, QuizQuestion, RockolaState } from '../types'
+import type { Incident, QuizQuestion, RockolaState, Track } from '../types'
 import { clearDemoState, readDemoState, writeDemoState } from './storage'
 import type { StorageLike } from './storage'
+import { addTrackToQueue, selectTrackForPlayback } from './rockolaDemoService'
 
 class MemoryStorage implements StorageLike {
   private values = new Map<string, string>()
@@ -34,9 +35,14 @@ const rockola: RockolaState = {
   roomName: 'Sala', roomCode: 'DEMO01', currentParticipantId: 'you',
   participants: [{ id: 'you', name: 'Tú' }],
   queue: [
-    { id: 'one', title: 'Uno', artist: 'Demo', album: 'Demo', duration: 100, addedBy: 'A', votes: ['friend'], status: 'playing' },
-    { id: 'two', title: 'Dos', artist: 'Demo', album: 'Demo', duration: 100, addedBy: 'B', votes: [], status: 'pending' },
+    { id: 'one', title: 'Uno', artist: 'Demo', album: 'Demo', duration: 100, previewUrl: 'https://audio-ssl.itunes.apple.com/one.m4a', artworkUrl: '', addedBy: 'A', votes: ['friend'], status: 'playing' },
+    { id: 'two', title: 'Dos', artist: 'Demo', album: 'Demo', duration: 100, previewUrl: 'https://audio-ssl.itunes.apple.com/two.m4a', artworkUrl: '', addedBy: 'B', votes: [], status: 'pending' },
   ],
+}
+
+const itunesTrack: Track = {
+  id: 'itunes-three', title: 'Tres', artist: 'Artista', album: 'Álbum', duration: 180,
+  previewUrl: 'https://audio-ssl.itunes.apple.com/three.m4a', artworkUrl: '',
 }
 
 describe('reglas de las demostraciones', () => {
@@ -58,6 +64,19 @@ describe('reglas de las demostraciones', () => {
     expect(advanced.queue.find((track) => track.status === 'playing')?.id).toBe('two')
     expect(advanced.queue[0].status).toBe('played')
     expect(rockola.queue[0].status).toBe('playing')
+  })
+
+  it('añade canciones con vista previa y activa la que se quiere escuchar', () => {
+    const emptyState: RockolaState = {
+      roomName: 'Sala', roomCode: 'DEMO01', currentParticipantId: 'you',
+      participants: [{ id: 'you', name: 'Tú' }], queue: [],
+    }
+    const added = addTrackToQueue(emptyState, itunesTrack)
+    expect(added.queue[0].status).toBe('playing')
+
+    const selected = selectTrackForPlayback(rockola, itunesTrack)
+    expect(selected.queue.find((track) => track.status === 'playing')?.id).toBe(itunesTrack.id)
+    expect(selected.queue.find((track) => track.id === 'one')?.status).toBe('pending')
   })
 
   it('persiste cada demo en una clave aislada y permite restaurarla', () => {
